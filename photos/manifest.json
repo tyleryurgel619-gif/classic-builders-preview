@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    {"id": "farmhouse", "title": "White Farmhouse", "service": "siding", "size": "wide", "caption": "Board-and-batten siding, black windows and a porch with a wood ceiling.", "photos": ["farmhouse-1.jpg", "farmhouse-2.jpg"]},
+    {"id": "frame-green", "title": "Roof Truss Framing", "service": "framing", "caption": "Roof trusses set and gable walls sheathed.", "photos": ["frame-green.jpg"]},
+    {"id": "bath-navy", "title": "Bathroom With Navy Vanity", "service": "bathrooms", "size": "tall", "caption": "New vanity, wainscoting and marble-look flooring.", "photos": ["bath-navy.jpg", "bath-navy-2.jpg"]},
+    {"id": "frame-red", "title": "New Home Framing", "service": "framing", "caption": "Exterior walls and roof trusses.", "photos": ["frame-red-truss.jpg", "frame-red-sky.jpg"]},
+    {"id": "pavilion", "title": "Open-Gable Porch", "service": "outside", "caption": "White posts and exposed trusses with a wood ceiling.", "photos": ["pavilion.jpg"]},
+    {"id": "door-craftsman", "title": "Craftsman Front Door", "service": "doors", "size": "tall", "caption": "New entry door, installed and trimmed.", "photos": ["door-craftsman.jpg"]},
+    {"id": "grey-siding", "title": "Dark Siding With White Trim", "service": "siding", "caption": "New siding and trim on a house and its addition.", "photos": ["grey-siding.jpg"]},
+    {"id": "patio", "title": "Stamped Concrete Patio", "service": "outside", "caption": "Patio and walkway running from the back steps to the shed.", "photos": ["patio-2.jpg", "patio-1.jpg"]},
+    {"id": "frame-closed", "title": "Walls and Roof Sheathing", "service": "framing", "caption": "Walls and roof sheathed, with window openings framed.", "photos": ["frame-red-closed.jpg"]},
+    {"id": "bath-sage", "title": "Bathroom Vanity and Countertop", "service": "bathrooms", "size": "tall", "caption": "New vanity, countertop and flooring.", "photos": ["bath-sage.jpg"]},
+    {"id": "door-oval", "title": "Entry Door With Oval Glass", "service": "doors", "size": "tall", "caption": "New entry door and storm door.", "photos": ["door-oval-in.jpg", "door-oval.jpg"]},
+    {"id": "garage", "title": "Garage Roof, Siding and Trim", "service": "siding", "caption": "Metal roof, metal siding and white trim.", "photos": ["garage-1.jpg", "garage-2.jpg"]},
+    {"id": "steps", "title": "Deck Steps and Railing", "service": "outside", "size": "tall", "caption": "Wide steps with white posts and black balusters.", "photos": ["steps.jpg"]},
+    {"id": "door-green", "title": "Green Side Door", "service": "doors", "size": "tall", "caption": "New side door in an older home.", "photos": ["door-green.jpg"]},
+    {"id": "stairs", "title": "Exterior Stairs", "service": "outside", "size": "tall", "caption": "New exterior stairs and railing.", "photos": ["stairs.jpg"]},
+    {"id": "apron", "title": "Concrete Garage Apron", "service": "outside", "caption": "New concrete pad at the garage doors.", "photos": ["apron.jpg"]}
+  ]
+}
